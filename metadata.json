@@ -1,0 +1,7 @@
+{
+  "name": "Dembe Music",
+  "description": "A premium, studio-inspired music production and sound design website featuring a custom audio player, service booking, and cinematic visual design.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
